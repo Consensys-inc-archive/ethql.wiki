@@ -1,4 +1,4 @@
-* [Home](https://github.com/ConsenSys/ethql/wiki)
+### [Home](https://github.com/ConsenSys/ethql/wiki)
 
 ### Setup and Deployment Models
 
