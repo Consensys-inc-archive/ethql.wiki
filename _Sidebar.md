@@ -13,6 +13,7 @@
 * [Feedback Channels](https://github.com/ConsenSys/ethql/wiki/Feedback-Channels)
 * [Coding Guidelines](https://github.com/ConsenSys/ethql/wiki/Coding-Guidelines)
 * [Contributor License Agreement](https://github.com/ConsenSys/ethql/wiki/Contributor-License-Agreement)
+* [Contributor Code of Conduct](https://github.com/ConsenSys/ethql/wiki/Code-of-Conduct)
 
 ### FAQ
 
