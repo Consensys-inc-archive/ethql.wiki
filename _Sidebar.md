@@ -3,13 +3,13 @@
 ### Setup and Deployment Models
 
 ### Query Handbook
-* Example Queries
+* [Example Queries](https://github.com/ConsenSys/ethql/wiki/Example-Queries)
 
 ### For Contributors
-* How to Contribute
-* Submitting Bugs and Suggestions
-* Feedback Channels
-* Coding Guidelines
-* Contributor License Agreement
+* [How to Contribute](https://github.com/ConsenSys/ethql/wiki/How-to-Contribute)
+* [Submitting Bugs and Suggestions](https://github.com/ConsenSys/ethql/wiki/Submitting-Bugs-and-Suggestions)
+* [Feedback Channels](https://github.com/ConsenSys/ethql/wiki/Feedback-Channels)
+* [Coding Guidelines](https://github.com/ConsenSys/ethql/wiki/Coding-Guidelines)
+* [Contributor License Agreement](https://github.com/ConsenSys/ethql/wiki/Contributor-License-Agreement)
 
 ### FAQ
