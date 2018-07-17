@@ -5,6 +5,7 @@
 * [Issue Tracking](https://github.com/ConsenSys/ethql/wiki/Issue-Tracking)
 
 ### Query Handbook
+* [Top-Level Queries](https://github.com/ConsenSys/ethql/wiki/Top-Level-Queries)
 * [Example Queries](https://github.com/ConsenSys/ethql/wiki/Example-Queries)
 
 ### For Contributors
