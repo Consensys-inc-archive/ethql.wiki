@@ -3,6 +3,7 @@
 ### Setup and Deployment Models
 
 ### Query Handbook
+* Example Queries
 
 ### For Contributors
 * Opening Issues
