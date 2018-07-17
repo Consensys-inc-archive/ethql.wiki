@@ -1,3 +1,3 @@
-You must sign a Contribution License Agreement (CLA) before your PR will be merged. This a one-time requirement for Microsoft projects in GitHub. You can read more about Contribution License Agreements (CLA) on Wikipedia.
+You must sign a Contribution License Agreement (CLA) before your pull request will be merged. This a one-time requirement for contributing to EthQL. You can read more about [Contributor License Agreements (CLA)](https://en.wikipedia.org/wiki/Contributor_License_Agreement) on Wikipedia.
 
-However, you don't have to do this up-front. You can simply clone, fork, and submit your pull-request as usual.
+Signing the CLA doesn't have to be done up-front, it is only required for your pull request to be merged. You can clone, fork, and submit your pull request as usual.
