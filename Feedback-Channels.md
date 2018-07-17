@@ -4,4 +4,7 @@ As a development team we want to be present on many channels (Github issues, Git
 Github issues should be used for bugs and feature requests. How to submit good bugs and feature requests is described in [How to Contribute](https://github.com/ConsenSys/ethql/wiki/How-to-Contribute) and how we track issues is described in [Issue Tracking](https://github.com/ConsenSys/ethql/wiki/Issue-Tracking).
 
 ## Gitter Chat Room
-The [Gitter Channel](https://gitter.im/ethql/Lobby) provides a place where the Community can get together and collaborate
+The [Gitter Channel](https://gitter.im/ethql/Lobby) provides a place where the Community can get together and collaborate.
+
+## Twitter
+For general PegaSys-wide updates, follow [@PegaSysEng](https://twitter.com/PegasysEng). You may also follow the personal accounts of Raul Kripalani ([@raulvk](https://twitter.com/raulvk)) and Akhila Raju ([@akhilasraju](http://twitter.com/akhilasraju)), where they regularly post updates to EthQL.
