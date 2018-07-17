@@ -30,6 +30,7 @@ Select an account by `address: string`.
 ```graphql
 {
   account(address: "0x0000000000000000000000000000000000000000") {
+    balance
     code
     transactionCount
   }
