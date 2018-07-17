@@ -1,1 +1,2 @@
-.
+## Contributing Fixes
+If you are interested in fixing issues and contributing directly to the code base, please see the section [How to Contribute](https://github.com/Microsoft/vscode/wiki/How-to-Contribute).
