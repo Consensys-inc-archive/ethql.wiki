@@ -6,8 +6,10 @@
 * Example Queries
 
 ### For Contributors
-* Opening Issues
-* Opening Pull Requests
-* Running Tests
+* How to Contribute
+* Submitting Bugs and Suggestions
+* Feedback Channels
+* Coding Guidelines
+* Contributor License Agreement
 
 ### FAQ
