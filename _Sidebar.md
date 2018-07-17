@@ -18,4 +18,4 @@
 
 ### Team
 * [EthQL Team](https://github.com/ConsenSys/ethql/wiki/EthQL-Team)
-* [About PegaSys](https://pegasys.tech/)
+* [About PegaSys](https://github.com/ConsenSys/ethql/wiki/About-Pegasys)
