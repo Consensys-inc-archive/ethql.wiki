@@ -1,6 +1,7 @@
 ### [Home](https://github.com/ConsenSys/ethql/wiki)
 
 ### Setup and Deployment Models
+* [Quickstart](https://github.com/ConsenSys/ethql/wiki/Quickstart)
 
 ### Query Handbook
 * [Example Queries](https://github.com/ConsenSys/ethql/wiki/Example-Queries)
