@@ -15,3 +15,7 @@
 * [Contributor License Agreement](https://github.com/ConsenSys/ethql/wiki/Contributor-License-Agreement)
 
 ### FAQ
+
+### Team
+* [EthQL Team](https://github.com/ConsenSys/ethql/wiki/EthQL-Team)
+* [About PegaSys](https://pegasys.tech/)
