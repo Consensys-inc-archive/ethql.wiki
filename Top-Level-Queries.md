@@ -8,7 +8,7 @@ Select a single block by one of the following: `number: int`, `tag: string`, or 
 }
 ```
 ### Select multiple blocks
-Select multiple blocks by either `numbers: [int]`, or `hashes: [string]`.
+Select multiple blocks by either `numbers: [int]` or `hashes: [string]`.
 ```graphql
 {
   blocks(numbers: [1202, 20502, 292]) {
@@ -17,7 +17,7 @@ Select multiple blocks by either `numbers: [int]`, or `hashes: [string]`.
 }
 ```
 ### Select a range of blocks
-Select a range of blocks by either `numberRange: [int, int]`, or `hashRange: [string, string]`.
+Select a range of blocks by either `numberRange: [int, int]` or `hashRange: [string, string]`.
 ```graphql
 {
   blocksRange(numberRange: [10, 12]) {
@@ -46,7 +46,7 @@ Select a transaction by `hash: string`.
 }
 ```
 ### Check server health
-Check health of the server.
+Check if the server is healthy.
 ```graphql
 {
   health
