@@ -1,5 +1,3 @@
-Welcome to the EthQL wiki!
-
 EthQL is a GraphQL interface to Ethereum.
 
 EthQL is a server that exposes a GraphQL endpoint to the public Ethereum ledger. It works against the standard JSON-RPC APIs offered by all Ethereum clients. It is built in TypeScript, and thus leverages the vast ecosystem of GraphQL tooling while preserving compile-time type safety.
