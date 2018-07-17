@@ -15,7 +15,7 @@
 * [Contributor License Agreement](https://github.com/ConsenSys/ethql/wiki/Contributor-License-Agreement)
 * [Contributor Code of Conduct](https://github.com/ConsenSys/ethql/wiki/Contributor-Code-of-Conduct)
 
-### FAQ
+### [FAQ](https://github.com/ConsenSys/ethql/wiki/FAQ)
 
 ### Team
 * [EthQL Team](https://github.com/ConsenSys/ethql/wiki/EthQL-Team)
