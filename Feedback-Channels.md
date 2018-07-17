@@ -1,1 +1,6 @@
-.
+As a development team we want to be present on many channels (Github issues, Gitter, Twitter). We want to be responsive and at the same time be effective, for example, we want to avoid having to provide the same answer on different channels. This page describes how the development team intends to use and be active on the different channels.
+
+## Github Issues
+Github issues should be used for bugs and feature requests. How to submit good bugs and feature requests is described in [How to Contribute](https://github.com/ConsenSys/ethql/wiki/How-to-Contribute) and how we track issues is described in [Issue Tracking](https://github.com/ConsenSys/ethql/wiki/Issue-Tracking).
+
+## Stack Overflow
