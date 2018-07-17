@@ -1,4 +1,4 @@
-Welcome to the ethql wiki!
+Welcome to the EthQL wiki!
 
 EthQL is a GraphQL interface to Ethereum.
 
