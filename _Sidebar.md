@@ -1,2 +1,2 @@
 ### Content
-* Home
+* [Home](https://github.com/ConsenSys/ethql/wiki)
