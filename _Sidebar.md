@@ -2,13 +2,13 @@
 
 ### Setup and Deployment Models
 * [Quickstart](https://github.com/ConsenSys/ethql/wiki/Quickstart)
+* [Issue Tracking](https://github.com/ConsenSys/ethql/wiki/Issue-Tracking)
 
 ### Query Handbook
 * [Example Queries](https://github.com/ConsenSys/ethql/wiki/Example-Queries)
 
 ### For Contributors
 * [How to Contribute](https://github.com/ConsenSys/ethql/wiki/How-to-Contribute)
-* [Issue Tracking](https://github.com/ConsenSys/ethql/wiki/Issue-Tracking)
 * [Submitting Bugs and Suggestions](https://github.com/ConsenSys/ethql/wiki/Submitting-Bugs-and-Suggestions)
 * [Feedback Channels](https://github.com/ConsenSys/ethql/wiki/Feedback-Channels)
 * [Coding Guidelines](https://github.com/ConsenSys/ethql/wiki/Coding-Guidelines)
