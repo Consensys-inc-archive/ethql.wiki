@@ -1,5 +1,6 @@
 ## Select a single block
-Select a single block by one of the following: `number: int`, `tag: string`, or `hash: string`.
+Select a single block by one of the following: `number: BlockNumber`, `tag: string`, or `hash: string`.
+
 ```graphql
 {
   block(number: 1234) {
