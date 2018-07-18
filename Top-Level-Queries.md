@@ -1,22 +1,43 @@
-### Select a single block
+## Select a single block
 Select a single block by one of the following: `number: int`, `tag: string`, or `hash: string`.
 ```graphql
 {
-  block(number: 12345) {
+  block(number: 1234) {
     hash
   }
 }
 ```
-### Select multiple blocks
+The above example query will return:
+```graphql
+{
+  block: [
+    { hash: '0x624d6c50f4edff05693806953b211050ef3e674ed18b1a1a6e64352086006f9e' } 
+  ]
+}
+```
+
+## Select multiple blocks
 Select multiple blocks by either `numbers: [int]` or `hashes: [string]`.
 ```graphql
 {
-  blocks(numbers: [1202, 20502, 292]) {
-    hash
+  blocks(hashes: ["0x624d6c50f4edff05693806953b211050ef3e674ed18b1a1a6e64352086006f9e",
+      "0xbfe0f792a89bd44e6c22224a84721edfedb334e521afb365fd397442bc1b2b81",
+      "0x0cd6b3ef09f74b86fd8e17122deae11c1016a578797472bee1a3bb138323954b"]) {
+    number
   }
 }
 ```
-### Select a range of blocks
+The above example query will return:
+```graphql
+{
+  blocks: [
+    { number: 1234 }, 
+    { number: 1235 }, 
+    { number: 12342 }
+  ]
+}
+```
+## Select a range of blocks
 Select a range of blocks by either `numberRange: [int, int]` or `hashRange: [string, string]`.
 ```graphql
 {
@@ -25,18 +46,30 @@ Select a range of blocks by either `numberRange: [int, int]` or `hashRange: [str
   }
 }
 ```
-### Select an account
+The above example query will return:
+```graphql
+{ blocksRange: [{ timestamp: '1438270128' }, { timestamp: '1438270136' }, { timestamp: '1438270144' }] }
+```
+## Select an account
 Select an account by `address: string`.
 ```graphql
 {
-  account(address: "0x0000000000000000000000000000000000000000") {
+  account(address: "0x0000000000000000000000000000000000000001") {
     balance
     code
     transactionCount
   }
 }
 ```
-### Select a transaction
+The above example query will return:
+```graphql
+{
+  account: {
+    code: '0x',
+    transactionCount: 0 
+}
+```
+## Select a transaction
 Select a transaction by `hash: string`.
 ```graphql
 {
@@ -45,10 +78,20 @@ Select a transaction by `hash: string`.
   }
 }
 ```
-### Check server health
+The above example query will return:
+```graphql
+
+```
+## Check server health
 Check if the server is healthy.
 ```graphql
 {
   health
+}
+```
+The above example query will return:
+```graphql
+{ 
+  health: ok
 }
 ```
