@@ -12,7 +12,7 @@
 * Account->Storage: Queries on Accounts
 * Block->Account: Address Queries on Blocks
 * Block->Transaction: Transaction Queries on Blocks
-* [Example Queries](https://github.com/ConsenSys/ethql/wiki/Example-Queries)
+* [Complex Query Examples](https://github.com/ConsenSys/ethql/wiki/Complex-Query-Examples)
 
 ### For Contributors
 * [How to Contribute](https://github.com/ConsenSys/ethql/wiki/How-to-Contribute)
