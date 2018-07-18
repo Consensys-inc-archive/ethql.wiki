@@ -9,6 +9,8 @@
 * [Block Query Parameters](https://github.com/ConsenSys/ethql/wiki/Block-Query-Parameters)
 * [Account Query Parameters](https://github.com/ConsenSys/ethql/wiki/Account-Query-Parameters)
 * [Transaction Query Parameters](https://github.com/ConsenSys/ethql/wiki/Transaction-Query-Parameters)
+* [Log Query Parameters](https://github.com/ConsenSys/ethql/wiki/Log-Query-Parameters)
+* [Decoded Transaction Query Parameters](https://github.com/ConsenSys/ethql/wiki/Decoded-Transaction-Query-Parameters)
 * Account->Storage: Queries on Accounts
 * Block->Account: Address Queries on Blocks
 * Block->Transaction: Transaction Queries on Blocks
