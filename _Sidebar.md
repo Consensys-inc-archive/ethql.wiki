@@ -6,8 +6,8 @@
 
 ### Query Handbook
 * [Top-Level Queries](https://github.com/ConsenSys/ethql/wiki/Top-Level-Queries)
-* [Account Query Parameters](https://github.com/ConsenSys/ethql/wiki/Account-Query-Parameters)
 * [Block Query Parameters](https://github.com/ConsenSys/ethql/wiki/Block-Query-Parameters)
+* [Account Query Parameters](https://github.com/ConsenSys/ethql/wiki/Account-Query-Parameters)
 * [Transaction Query Parameters](https://github.com/ConsenSys/ethql/wiki/Transaction-Query-Parameters)
 * Account->Storage: Queries on Accounts
 * Block->Account: Address Queries on Blocks
