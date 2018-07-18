@@ -1,5 +1,4 @@
 The following parameters can be queried on an account. For details on each parameter, please see below.
-
 ```graphql
 {
   account(address: "0x0000000000000000000000000000000000000001") {
