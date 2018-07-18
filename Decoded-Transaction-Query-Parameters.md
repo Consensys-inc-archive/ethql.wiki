@@ -24,3 +24,17 @@ The example query above returns the following:
   }
 }
 ```
+### `entity`
+Type: Entity
+
+Returns the entity this transaction refers to. See documentation on the Entity type.
+
+### `standard`
+Type: String
+
+Returns the ERC standard (or official name) this transaction appears to comply with.
+
+### `operation`
+Type: String
+
+Returns the name of the function invoked in this transaction.
