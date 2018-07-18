@@ -1,4 +1,4 @@
-The following parameters can be queried on a transaction's logs. For details on each parameter, please see below.
+The following parameters can be queried on the logs of a transaction. For details on each parameter, please see below.
 ```graphql
 {
   transaction(hash: "0x7cc930cef131502bb78c13012caf0d99117892601b81fb95958aac98191fe6fb") {
