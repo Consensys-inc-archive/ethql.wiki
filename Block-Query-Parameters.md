@@ -21,6 +21,19 @@ The following parameters can be queried on a block. For details on each paramete
     difficulty
     totalDifficulty
     ommers
+    transactionAt(index: 10) {
+      status
+    }
+    transactionsInvolving(participants: ["0x4156D3342D5c385a87D264F90653733592000581", "0x0D17Ed2bBB242173d72B28bBc42216AC2fE53a88"]) {
+      from {
+        address
+      }
+      to {
+        address
+      }
+    }
+    transactionsRoles(from: "0x3f5CE5FBFe3E9af3971dD833D26bA9b5C936f0bE", to: "0x4156D3342D5c385a87D264F90653733592000581") {
+    }
   }
 }
 ```
@@ -50,6 +63,36 @@ The example query above returns the following:
     difficulty: 3150344077203649,
     totalDifficulty: 3.6724454067695114e+21,
     ommers: null
+    transactionAt: {
+      status: 'SUCCESS'
+    }
+    transactionsInvolving: {
+      {
+        from: {
+          address: '0x3f5CE5FBFe3E9af3971dD833D26bA9b5C936f0bE'
+        },
+        to: {
+          address: '0x0D17Ed2bBB242173d72B28bBc42216AC2fE53a88'
+        }
+      },
+      {
+        from: {
+          address: '0x3f5CE5FBFe3E9af3971dD833D26bA9b5C936f0bE'
+        },
+        to: {
+          address: '0x4156D3342D5c385a87D264F90653733592000581'
+        }
+      }
+    }
+    transactionsRoles: {
+      from: {
+        address: '0x3f5CE5FBFe3E9af3971dD833D26bA9b5C936f0bE'
+      }
+      to: {
+        address: '0x4156D3342D5c385a87D264F90653733592000581'
+      }
+      value: 314916320000000000
+    }
   }
 }
 ```
