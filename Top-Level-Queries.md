@@ -54,8 +54,7 @@ The above example query will return:
 Select an account by `address: string`.
 ```graphql
 {
-  account(address: "0x0000000000000000000000000000000000000001") {
-    balance
+  account(address: "0x0000000000000000000000000000000000000000") {
     code
     transactionCount
   }
