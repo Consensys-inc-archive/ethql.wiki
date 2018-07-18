@@ -12,7 +12,7 @@ The example query above returns the following:
 ```graphql
 {
   block: { 
-    hash: '0x624d6c50f4edff05693806953b211050ef3e674ed18b1a1a6e64352086006f9e'
+    hash: "0x624d6c50f4edff05693806953b211050ef3e674ed18b1a1a6e64352086006f9e"
   }
 }
 ```
@@ -32,8 +32,8 @@ The example query above returns the following:
 ```graphql
 {
   blocks: [
-    { number: 1234 }, 
-    { number: 1235 }, 
+    { number: 1234 } 
+    { number: 1235 }
     { number: 12342 }
   ]
 }
@@ -51,9 +51,9 @@ The example query above returns the following:
 ```graphql
 { 
   blocksRange: [
-    { timestamp: '1438270128' }, 
-    { timestamp: '1438270136' }, 
-    { timestamp: '1438270144' }
+    { timestamp: "1438270128" } 
+    { timestamp: "1438270136" }
+    { timestamp: "1438270144" }
   ] 
 }
 ```
@@ -71,7 +71,7 @@ The example query above returns the following:
 ```graphql
 {
   account: {
-    code: '0x',
+    code: "0x"
     transactionCount: 0
   }
 }
