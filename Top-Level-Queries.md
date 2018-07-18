@@ -8,7 +8,7 @@ Select a single block by one of the following: `number: BlockNumber`, `tag: stri
   }
 }
 ```
-The above example query will return:
+The example query above returns the following:
 ```graphql
 {
   block: { 
@@ -28,7 +28,7 @@ Select multiple blocks by either `numbers: [int]` or `hashes: [string]`.
   }
 }
 ```
-The above example query will return:
+The example query above returns the following:
 ```graphql
 {
   blocks: [
@@ -47,7 +47,7 @@ Select a range of blocks by either `numberRange: [int, int]` or `hashRange: [str
   }
 }
 ```
-The above example query will return:
+The example query above returns the following:
 ```graphql
 { 
   blocksRange: [
@@ -67,7 +67,7 @@ Select an account by `address: string`.
   }
 }
 ```
-The above example query will return:
+The example query above returns the following:
 ```graphql
 {
   account: {
@@ -85,7 +85,7 @@ Select a transaction by `hash: string`.
   }
 }
 ```
-The above example query will return:
+The example query above returns the following:
 ```graphql
 {
   transaction: { 
@@ -100,7 +100,7 @@ Check if the server is healthy.
   health
 }
 ```
-The above example query will return:
+The example query above returns the following:
 ```graphql
 { 
   health: ok
