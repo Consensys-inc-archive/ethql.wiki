@@ -10,9 +10,9 @@ Select a single block by one of the following: `number: int`, `tag: string`, or 
 The above example query will return:
 ```graphql
 {
-  block: [
-    { hash: '0x624d6c50f4edff05693806953b211050ef3e674ed18b1a1a6e64352086006f9e' } 
-  ]
+  block: { 
+    hash: '0x624d6c50f4edff05693806953b211050ef3e674ed18b1a1a6e64352086006f9e'
+  }
 }
 ```
 
@@ -48,7 +48,13 @@ Select a range of blocks by either `numberRange: [int, int]` or `hashRange: [str
 ```
 The above example query will return:
 ```graphql
-{ blocksRange: [{ timestamp: '1438270128' }, { timestamp: '1438270136' }, { timestamp: '1438270144' }] }
+{ 
+  blocksRange: [
+    { timestamp: '1438270128' }, 
+    { timestamp: '1438270136' }, 
+    { timestamp: '1438270144' }
+  ] 
+}
 ```
 ## Select an account
 Select an account by `address: string`.
@@ -65,7 +71,8 @@ The above example query will return:
 {
   account: {
     code: '0x',
-    transactionCount: 0 
+    transactionCount: 0
+  }
 }
 ```
 ## Select a transaction
@@ -79,7 +86,11 @@ Select a transaction by `hash: string`.
 ```
 The above example query will return:
 ```graphql
-
+{
+  transaction: { 
+    nonce: 10
+  }
+}
 ```
 ## Check server health
 Check if the server is healthy.
