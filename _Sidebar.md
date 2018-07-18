@@ -6,6 +6,7 @@
 
 ### Query Handbook
 * [Top-Level Queries](https://github.com/ConsenSys/ethql/wiki/Top-Level-Queries)
+* [Block Queries](https://github.com/ConsenSys/ethql/wiki/Block-Queries)
 * Account->Storage: Queries on Accounts
 * Block->Account: Address Queries on Blocks
 * Block->Transaction: Transaction Queries on Blocks
