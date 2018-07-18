@@ -16,6 +16,8 @@ The following parameters can be queried on the logs of a transaction. For detail
       }
       decoded {
         event
+        entity
+        standard
       }
     }
   }
@@ -63,7 +65,9 @@ The example query above returns the following:
             hash: "0x7cc930cef131502bb78c13012caf0d99117892601b81fb95958aac98191fe6fb"
           }
           decoded: {
-            event: "Transfer"
+            event: "Transfer",
+            entity: "token",
+            standard: "ERC20"
           }
         }
       ]
