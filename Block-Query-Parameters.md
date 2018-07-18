@@ -86,7 +86,7 @@ _(Note: transactions under transactions(filter) were omitted to save space)_
         nonce: 330595
         inputData: null
         logs: []
-      }
+      },
             .
             .
             .
@@ -104,7 +104,7 @@ _(Note: transactions under transactions(filter) were omitted to save space)_
         to: {
           address: "0x0D17Ed2bBB242173d72B28bBc42216AC2fE53a88"
         }
-      }
+      },
       {
         from: {
           address: "0x3f5CE5FBFe3E9af3971dD833D26bA9b5C936f0bE"
