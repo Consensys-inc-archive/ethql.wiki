@@ -1,4 +1,4 @@
-The following parameters can be queried on an account. For details on each parameter, please see below.
+The following parameters can be queried on a block. For details on each parameter, please see [EthQL demo](https://ethql-alpha.infura.io/graphql).
 ```graphql
 {
   account(address: "0x0000000000000000000000000000000000000001") {
@@ -13,30 +13,3 @@ The following parameters can be queried on an account. For details on each param
 The example query above returns the following:
 ```graphql
 ```
-### `address`
-Type: Address
-
-Returns the address of this account.
-
-### `balance(unit)`
-Input: `unit: Unit`
-
-Type: Long
-
-Returns the balance of this account.
-### `code`
-Type: String
-
-Returns the code behind this account.
-### `type`
-Type: AccountType
-
-Returns the type of this account.
-### `transactionCount`
-Type: Int
-
-Returns the number of transactions this account has sent.
-### `storage`
-Type: Storage
-
-Returns the storage of this account.
