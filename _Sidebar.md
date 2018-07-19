@@ -11,7 +11,7 @@
 * [Transaction Query Parameters](https://github.com/ConsenSys/ethql/wiki/Transaction-Query-Parameters)
 * [Log Query Parameters](https://github.com/ConsenSys/ethql/wiki/Log-Query-Parameters)
 * [Decoded Transaction Query Parameters](https://github.com/ConsenSys/ethql/wiki/Decoded-Transaction-Query-Parameters)
-* [Types](https://github.com/ConsenSys/ethql/wiki/Types)
+* [Types](https://github.com/ConsenSys/ethql/wiki/Types-&-Enums)
 * [Complex Query Examples](https://github.com/ConsenSys/ethql/wiki/Complex-Query-Examples)
 
 ### For Contributors
