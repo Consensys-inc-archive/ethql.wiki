@@ -50,7 +50,7 @@ The following parameters can be queried on a block. For details on each paramete
 ```
 The example query above returns the following:
 
-_(Note: transactions under transactions(filter) were omitted to save space)_
+_Note: transactions under transactions(filter) were omitted to save space_
 
 ```graphql
 {
