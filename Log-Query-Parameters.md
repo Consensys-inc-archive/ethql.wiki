@@ -1,4 +1,4 @@
-The following parameters can be queried on the logs of a transaction. For details on each parameter, please see below.
+The following parameters can be queried on a block. For details on each parameter, please see [EthQL demo](https://ethql-alpha.infura.io/graphql).
 ```graphql
 {
   transaction(hash: "0x7cc930cef131502bb78c13012caf0d99117892601b81fb95958aac98191fe6fb") {
@@ -75,38 +75,3 @@ The example query above returns the following:
   }
 }
 ```
-
-### `index`
-Type: Int
-
-Returns the index of this log in the block's logs array.
-
-### `account`
-Type: Account
-
-Returns the account that emitted this log.
-
-### `topics`
-Type: [String]
-
-Returns the topics under which this log was published.
-
-### `data`
-Type: String
-
-Returns the data within this log statement.
-
-### `block`
-Type: Block
-
-Returns the block this log was contained in.
-
-### `transaction`
-Type: Transaction
-
-Returns the transaction that emitted this log.
-
-### `decoded`
-Type: DecodedLog
-
-Returns the decoded log. This is a best-effort interpretation of the log data.  There may be cases where a log cannot be unambiguously decoded. For example, because some standards share event signatures, a single log may appear to match several different standards.
