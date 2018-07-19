@@ -1,7 +1,7 @@
-Get the amount of gas expended in each transaction sent from address "0xF5bd64885c1330994Ca1E51c003916F3278A8bE9" in block 5000000.
+Get the amount of gas expended in each transaction sent from address "0xF5bd64885c1330994Ca1E51c003916F3278A8bE9" in blocks 5942631, 5942640, 5927788, and 5441440.
 ```graphql
 {
-  block(number: 5000000) {
+  blocks(numbers: [5942631, 5942640, 5927788, 5441440]) {
     transactionsRoles(from:"0xF5bd64885c1330994Ca1E51c003916F3278A8bE9") {
       gasPrice
     }
