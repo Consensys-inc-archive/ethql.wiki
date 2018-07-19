@@ -2,19 +2,19 @@ Get the amount of gas expended in each transaction sent from a certain address i
 ```graphql
 
 ```
-
+Account storage
 ```graphql
 
 ```
-
+Logs -> Transactions with Logs -> topics and decoded log information.
 ```graphql
 
 ```
-
+.
 ```graphql
 
 ```
-
+.
 ```graphql
 
 ```
