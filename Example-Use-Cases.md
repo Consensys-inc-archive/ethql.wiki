@@ -8,9 +8,15 @@ Get the amount of gas expended in each transaction sent from address "0xF5bd6488
   }
 }
 ```
-Account storage [Fiddle with this query.]()
+Reveal what is stored at Solidity Contract storage at index 0 for account "0x06012c8cf97BEaD5deAe237070F9587f8E7A266d". [Fiddle with this query.](http://ethql-lb-979715030.eu-west-3.elb.amazonaws.com/graphql?query=%7B%0A%20account(address%3A%20%E2%80%9C0x06012c8cf97BEaD5deAe237070F9587f8E7A266d%E2%80%9D)%7B%0A%20%20%20storage%7B%0A%20%20%20%20%20value(at%3A%200)%0A%20%20%20%7D%0A%20%7D%0A%7D)
 ```graphql
-
+{
+ account(address: “0x06012c8cf97BEaD5deAe237070F9587f8E7A266d”){
+   storage{
+     value(at: 0)
+   }
+ }
+}
 ```
 Fetch the log topics and attempt to decode the transaction to reveal event, entity, and standard information of transaction hash "0x7cc930cef131502bb78c13012caf0d99117892601b81fb95958aac98191fe6fb". [Fiddle with this query.](http://ethql-lb-979715030.eu-west-3.elb.amazonaws.com/graphql?query=%7B%0A%20%20transaction(hash%3A%20%220x7cc930cef131502bb78c13012caf0d99117892601b81fb95958aac98191fe6fb%22)%20%7B%0A%20%20%20%20logs%20%7B%0A%20%20%20%20%20%20topics%0A%20%20%20%20%20%20decoded%20%7B%0A%20%20%20%20%20%20%20%20event%0A%20%20%20%20%20%20%20%20entity%0A%20%20%20%20%20%20%20%20standard%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D)
 ```graphql
