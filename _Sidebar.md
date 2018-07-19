@@ -15,6 +15,7 @@
 * Block->Account: Address Queries on Blocks
 * Block->Transaction: Transaction Queries on Blocks
 * [Complex Query Examples](https://github.com/ConsenSys/ethql/wiki/Complex-Query-Examples)
+* [Types](https://github.com/ConsenSys/ethql/wiki/Types)
 
 ### For Contributors
 * [How to Contribute](https://github.com/ConsenSys/ethql/wiki/How-to-Contribute)
