@@ -1,4 +1,4 @@
-### `enum BlockTag`
+## enum BlockTag
 
 Named block identifiers; either `EARLIEST`, `LATEST`, `PENDING`.
 
