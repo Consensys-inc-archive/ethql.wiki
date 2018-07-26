@@ -8,9 +8,9 @@
 * [Example Use Cases](https://github.com/ConsenSys/ethql/wiki/Example-Use-Cases)
 * [Block Query Fields](https://github.com/ConsenSys/ethql/wiki/Block-Query-Fields)
 * [Account Query Fields](https://github.com/ConsenSys/ethql/wiki/Account-Query-Fields)
-* [Transaction Query Parameters](https://github.com/ConsenSys/ethql/wiki/Transaction-Query-Parameters)
-* [Log Query Parameters](https://github.com/ConsenSys/ethql/wiki/Log-Query-Parameters)
-* [Decoded Transaction Query Parameters](https://github.com/ConsenSys/ethql/wiki/Decoded-Transaction-Query-Parameters)
+* [Transaction Query Fields](https://github.com/ConsenSys/ethql/wiki/Transaction-Query-Fields)
+* [Log Query Fields](https://github.com/ConsenSys/ethql/wiki/Log-Query-Fields)
+* [Decoded Transaction Query Fields](https://github.com/ConsenSys/ethql/wiki/Decoded-Transaction-Query-Fields)
 
 ### For Contributors
 * [How to Contribute](https://github.com/ConsenSys/ethql/wiki/How-to-Contribute)
