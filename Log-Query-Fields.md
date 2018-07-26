@@ -62,7 +62,7 @@ The example query above returns the following:
   }
 }
 ```
-## Transaction logs from 'block' root field
+## Transaction logs from 'transaction' root field
 [Fiddle with this query.](https://ethql-alpha.infura.io/graphql?query=%7B%0A%20%20transaction(hash%3A%20%220x7cc930cef131502bb78c13012caf0d99117892601b81fb95958aac98191fe6fb%22)%20%7B%0A%20%20%20%20logs%20%7B%0A%20%20%20%20%20%20index%0A%20%20%20%20%20%20account%20%7B%0A%20%20%20%20%20%20%20%20address%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20topics%0A%20%20%20%20%20%20data%0A%20%20%20%20%20%20block%20%7B%0A%09hash%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20transaction%20%7B%0A%09hash%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20decoded%20%7B%0A%20%20%20%20%20%20%20%20event%0A%20%20%20%20%20%20%20%20entity%0A%20%20%20%20%20%20%20%20standard%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A)
 ```graphql
 {
