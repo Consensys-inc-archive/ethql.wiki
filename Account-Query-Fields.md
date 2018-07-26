@@ -1,4 +1,4 @@
-The following fields can be queried on an account. For information on each field, search the Document Explorer in the EthQL demo for the 'Account' field. [Fiddle with this query.](http://ethql-lb-979715030.eu-west-3.elb.amazonaws.com/graphql?query=%7B%0A%20account(address%3A%20%220x06012c8cf97BEaD5deAe237070F9587f8E7A266d%22)%7B%0A%20%20%20%20address%0A%20%20%20%20balance%0A%20%20%20%20code%0A%20%20%20%20type%0A%20%20%20%20transactionCount%0A%20%7D%0A%7D)
+The following fields can be queried on an account. For information on each field, search the Document Explorer in the EthQL demo for the 'Account' field. [Fiddle with this query.](https://ethql-alpha.infura.io/graphql?query=%7B%0A%20account(address%3A%20%220x06012c8cf97BEaD5deAe237070F9587f8E7A266d%22)%7B%0A%20%20%20%20address%0A%20%20%20%20balance%0A%20%20%20%20code%0A%20%20%20%20type%0A%20%20%20%20transactionCount%0A%20%7D%0A%7D%0A)
 
 ```graphql
 {
