@@ -106,7 +106,7 @@ The example query above returns the following:
             "0x000000000000000000000000f477dc44297101ab68e7f05936d8f0810a223878",
             "0x484b4e0000000000000000000000000000000000000000000000000000000000"
           ]
-          data: "0x0000000000000000000000000000000000000000000000000000001c3e0a3a88000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000",
+          data: "0x0000000000000000000000000000000000000000000000000000001c3e0a3a88...",
           block: {
             hash: "0x7d5a4369273c723454ac137f48a4f142b097aa2779464e6505f1b1c5e37b5382"
           }
@@ -138,6 +138,189 @@ The example query above returns the following:
           }
         }
       ]
+    }
+  }
+}
+```
+## Transaction logs from ERC20 Approval Event
+[Fiddle with this query.](https://ethql-alpha.infura.io/graphql?query=%7B%0A%20%20block(number%3A%205011021)%20%7B%0A%20%20%20%20transactions(filter%3A%20%7B%20withInput%3A%20true%20%7D)%20%7B%0A%20%20%20%20%20%20decoded%20%7B%0A%09...%20on%20ERC20Approve%20%7B%0A%20%20%20%20%20%20%20%20%20%20entity%0A%20%20%20%20%20%20%20%20%20%20standard%0A%09%20%20%20%20operation%0A%20%20%20%20%20%20%20%20%20%20from%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20tokenBalance%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20spender%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20tokenBalance%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20value%0A%20%20%20%20%20%20%20%20%20%20tokenContract%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20account%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20address%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20symbol%0A%20%20%20%20%20%20%20%20%20%20%20%20totalSupply%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D)
+```graphql
+{
+  block(number: 5011021) {
+    transactions(filter: { withInput: true }) {
+      decoded {
+	... on ERC20Approve {
+          entity
+          standard
+	    operation
+          from {
+            account {
+              address
+            }
+            tokenBalance
+          }
+          spender {
+            account {
+              address
+            }
+            tokenBalance
+          }
+          value
+          tokenContract {
+            account {
+              address
+            }
+            symbol
+            totalSupply
+          }
+        }
+      }
+    }
+  }
+}
+```
+The example query above returns the following:
+
+_Note: transactions under transactions(filter) were omitted to save space_
+
+```graphql
+{
+  block(number: 5011021) {
+    transactions(filter: { withInput: true }) {
+            .
+            .
+            .
+      decoded: {
+        entity: "token"
+        standard: "ERC20"
+        operation: "approve"
+        from: {
+          account {
+            address: "0xb97dd07CCF7520418E34Fe2d857C16C5b17bF72d"
+          }
+          tokenBalance: 0
+        }
+        spender: {
+          account {
+            address: "0x2a0c0dbecc7e4d658f48e01e3fa353f44050c208"
+          }
+          tokenBalance: 2.186866194887079e+25
+        }
+        value: "4.316e+22"
+        tokenContract: {
+          account: {
+            address: "0xdA6cb58A0D0C01610a29c5A65c303e13e885887C"
+          }
+          symbol: "cV"
+          totalSupply: 9.931143978e+27
+        }
+      },
+            .
+            .
+            .
+      decoded: {
+        entity: "token"
+        standard: "ERC20"
+        operation: "approve"
+        from: {
+          account {
+            address: "0xd4A494Ea6F54E66CEe8a631a46464B0823aDEA64"
+          }
+          tokenBalance: 0
+        }
+        spender: {
+          account {
+            address: "0x8d12a197cb00d4747a1fe03395095ce2a5cc6819"
+          }
+          tokenBalance: 2.8866106731649495e+23
+        }
+        value: "250000000000000000000"
+        tokenContract: {
+          account: {
+            address: "0x9992eC3cF6A55b00978cdDF2b27BC6882d88D1eC"
+          }
+          symbol: "POLY"
+          totalSupply: 1e+27
+        }
+      },
+            .
+            .
+            .
+    }
+  }
+}
+```
+## Transaction logs from ERC20 Transfer Event
+[Fiddle with this query.](https://ethql-alpha.infura.io/graphql?query=%7B%0A%20%20block(number%3A%203100102)%20%7B%0A%20%20%20%20transactions(filter%3A%20%7B%20withInput%3A%20true%20%7D)%20%7B%0A%20%20%20%20%20%20decoded%20%7B%0A%09%20%20%20%20%20%20...%20on%20ERC20Transfer%20%7B%0A%20%20%20%20%20%20%20%20%20%20entity%0A%20%20%20%20%20%20%20%20%20%20standard%0A%09%20%20%20%20%20%20%20%20operation%0A%20%20%20%20%20%20%20%20%20%20from%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20account%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20address%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20tokenBalance%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20to%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20account%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20address%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20tokenBalance%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%09%09%09value%0A%20%20%20%20%20%20%20%20%20%20tokenContract%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20account%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20address%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20symbol%0A%20%20%20%20%20%20%20%20%20%20%20%20totalSupply%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D)
+```graphql
+{
+  block(number: 3100102) {
+    transactions(filter: { withInput: true }) {
+      decoded {
+        ... on ERC20Transfer {
+          entity
+          standard
+	  operation
+          from {
+            account {
+              address
+            }
+            tokenBalance
+          }
+          to {
+            account {
+              address
+            }
+            tokenBalance
+          }
+    	  value
+          tokenContract {
+            account {
+              address
+            }
+            symbol
+            totalSupply
+          }
+        }
+      }
+    }
+  }
+}
+```
+The example query above returns the following:
+
+_Note: transactions under transactions(filter) were omitted to save space_
+```graphql
+{
+  block(number: 3100102) {
+    transactions(filter: { withInput: true }) {
+      decoded {
+        ... on ERC20Transfer {
+          entity: "token"
+          standard: "ERC20"
+	  operation: "transfer"
+          from {
+            account {
+              address: "0x9e0B9dDbA97Dd4f7aDdab0B5F67036EEBE687606"
+            }
+            tokenBalance: 5.808409295652579e+22
+          }
+          to {
+            account {
+              address: "0x60623835fcbb0cf3e909cea55009b31bb431dd28"
+            }
+            tokenBalance: 20018400000000000000
+          }
+    	  value: "1749200000000000000"
+          tokenContract {
+            account {
+              address: "0x37a9679c41e99dB270Bda88DE8FF50c0Cd23f326"
+            }
+            symbol: "YOC"
+            totalSupply: 3.1e+24
+          }
+        }
+      }
     }
   }
 }
