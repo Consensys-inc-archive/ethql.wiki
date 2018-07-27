@@ -1,8 +1,8 @@
 Logs can be queried from the following:
 * [Transaction logs from 'block' root field](#Transaction-logs-from-'block'-root-field)
 * [Transaction logs from 'transaction' root field](#Transaction-logs-from-'transaction'-root-field)
-* [Transaction logs from ERC20 Approval Event](#Transaction-logs-from-ERC20-Approval-Event)
-* [Transaction logs from ERC20 Transfer Event](#Transaction-logs-from-ERC20-Transfer-Event)
+* [ERC20 Approval Event Logs](#ERC20-Approval-Event-Logs)
+* [ERC20 Transfer Event Logs](#ERC20-Transfer-Event-Logs)
 
 For information on each field, search the Document Explorer in the EthQL demo for the 'Log' field. 
 
@@ -148,7 +148,7 @@ The example query above returns the following:
   }
 }
 ```
-## Transaction logs from ERC20 Approval Event
+## ERC20 Approval Event Logs
 [Fiddle with this query.](https://ethql-alpha.infura.io/graphql?query=%7B%0A%20%20block(number%3A%205011021)%20%7B%0A%20%20%20%20transactions(filter%3A%20%7B%20withInput%3A%20true%20%7D)%20%7B%0A%20%20%20%20%20%20decoded%20%7B%0A%09...%20on%20ERC20Approve%20%7B%0A%20%20%20%20%20%20%20%20%20%20entity%0A%20%20%20%20%20%20%20%20%20%20standard%0A%09%20%20%20%20operation%0A%20%20%20%20%20%20%20%20%20%20from%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20tokenBalance%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20spender%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20tokenBalance%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20value%0A%20%20%20%20%20%20%20%20%20%20tokenContract%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20account%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20address%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20symbol%0A%20%20%20%20%20%20%20%20%20%20%20%20totalSupply%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D)
 ```graphql
 {
@@ -256,7 +256,7 @@ _Note: transactions under transactions(filter) were omitted to save space_
   }
 }
 ```
-## Transaction logs from ERC20 Transfer Event
+## ERC20 Transfer Event Logs
 [Fiddle with this query.](https://ethql-alpha.infura.io/graphql?query=%7B%0A%20%20block(number%3A%203100102)%20%7B%0A%20%20%20%20transactions(filter%3A%20%7B%20withInput%3A%20true%20%7D)%20%7B%0A%20%20%20%20%20%20decoded%20%7B%0A%09%20%20%20%20%20%20...%20on%20ERC20Transfer%20%7B%0A%20%20%20%20%20%20%20%20%20%20entity%0A%20%20%20%20%20%20%20%20%20%20standard%0A%09%20%20%20%20%20%20%20%20operation%0A%20%20%20%20%20%20%20%20%20%20from%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20account%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20address%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20tokenBalance%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20to%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20account%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20address%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20tokenBalance%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%09%09%09value%0A%20%20%20%20%20%20%20%20%20%20tokenContract%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20account%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20address%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20symbol%0A%20%20%20%20%20%20%20%20%20%20%20%20totalSupply%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D)
 ```graphql
 {
