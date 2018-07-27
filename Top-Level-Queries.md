@@ -1,4 +1,4 @@
-The following fields are root fields that can be retrieved at the top level of EthQL. Each root field, except for the server health field, have subfields that can queried. For simplicity sake, we show the root field with only one subfield queried in these examples. To see all of the subfields available, please take a look at the Query Parameters sections in the Query Handbook.
+The following fields are root fields that can be retrieved at the top level of EthQL. Each root field, except for the server health field, have subfields that can queried. For simplicity sake, we show the root field with only one subfield queried in these examples. To see all of the subfields available, please take a look at the Query Fields sections in the Query Handbook.
 
 ## Select a single block
 Select a single block by one of the following: `number: BlockNumber`, `tag: string`, or `hash: string`.
