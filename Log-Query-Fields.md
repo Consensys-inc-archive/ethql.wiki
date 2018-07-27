@@ -1,6 +1,6 @@
 Logs can be queried from the following:
-* [Transaction logs from 'block' root field](#transaction-logs-from-'block'-root-field)
-* [Transaction logs from 'transaction' root field](#transaction-logs-from-'transaction'-root-field)
+* [Transaction logs from 'block' root field](#transaction-logs-from-block-root-field)
+* [Transaction logs from 'transaction' root field](#transaction-logs-from-transaction-root-field)
 * [ERC20 Approval Event Logs](#erc20-approval-event-logs)
 * [ERC20 Transfer Event Logs](#erc20-transfer-event-logs)
 
