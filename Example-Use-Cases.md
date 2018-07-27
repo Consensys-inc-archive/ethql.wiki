@@ -1,4 +1,3 @@
-Use Cases
 * [Information on a single block](#Information-on-a-single-block)
 * [Information on specific blocks](#Information-on-specific-blocks)
 * [Information on a range of blocks](#Information-on-a-range-of-blocks)
