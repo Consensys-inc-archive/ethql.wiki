@@ -11,6 +11,7 @@
 * [Transaction Query Fields](https://github.com/ConsenSys/ethql/wiki/Transaction-Query-Fields)
 * [Log Query Fields](https://github.com/ConsenSys/ethql/wiki/Log-Query-Fields)
 * [Decoded Transaction Query Fields](https://github.com/ConsenSys/ethql/wiki/Decoded-Transaction-Query-Fields)
+* [ENS plugin: resolving names into addresses](https://github.com/ConsenSys/ethql/wiki/ENS-plugin:-resolving-names-into-addresses)
 
 ### For Contributors
 * [How to Contribute](https://github.com/ConsenSys/ethql/wiki/How-to-Contribute)
